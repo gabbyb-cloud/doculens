@@ -1,0 +1,11 @@
+Copyright and Rights Reservation
+
+Copyright © 2026 gabbyb-cloud. All rights reserved as to copyrightable original materials owned by the copyright holder.
+
+DocuLens is publicly presented for professional evaluation and demonstration. Public availability does not constitute a general-purpose open-source license for its original implementation.
+
+Except as permitted by applicable law, GitHub's Terms of Service, existing licenses or separate written authorization, no additional permission is granted to reproduce, modify, redistribute or commercially exploit the copyright holder's original materials.
+
+Third-party dependencies and materials remain governed by their respective licenses. Existing license permissions and contributor rights are preserved.
+
+The copyright holder retains the right to authorize separate uses of the original implementation.

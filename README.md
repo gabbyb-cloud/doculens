@@ -64,3 +64,5 @@ DocuLens is made available publicly for portfolio review and technical evaluatio
 Except as permitted by applicable law or platform terms, copying, modifying, redistributing, sublicensing, or commercially reusing the original project code requires prior permission from the copyright holder.
 
 Third-party dependencies and other third-party material retain their respective licenses. For licensing or reuse inquiries, contact the repository owner through GitHub.
+
+See [Copyright and rights reservation](COPYRIGHT.txt) for the standalone notice using the repository's public GitHub identity.
